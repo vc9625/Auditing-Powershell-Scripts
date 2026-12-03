@@ -1,4 +1,4 @@
 # Auditing-Powershell-Scripts
-Powershell Scripts consisting of auditing tools for AD, O365.
+PowerShell Scripts consisting of auditing tools for AD, O365.
 
-Auditor - Vrushabh Chitalia
+Auditor - Vrushabh Chitalia(Developer)
